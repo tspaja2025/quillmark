@@ -16,7 +16,7 @@ const nextConfig: NextConfig = {
     },
   },
   output: "export",
-  basePath: "/nextjs-quillmark",
+  basePath: "/quillmark",
   images: {
     unoptimized: true,
   },
