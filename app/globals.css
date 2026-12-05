@@ -1,0 +1,186 @@
+@import url("https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..600&family=Lato:wght@400;600;700&family=Red+Hat+Mono:wght@400;500&display=swap");
+@import "tailwindcss";
+
+@theme {
+  --color-light-primary: #7D1017;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #9E2A2B;
+  --color-light-on-primary-container: #FFB9B4;
+  --color-light-secondary: #436086;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #B3D1FD;
+  --color-light-on-secondary-container: #3C597F;
+  --color-light-tertiary: #00464C;
+  --color-light-on-tertiary: #FFFFFF;
+  --color-light-tertiary-container: #005F67;
+  --color-light-on-tertiary-container: #8FD6DF;
+  --color-light-error: #BA1A1A;
+  --color-light-on-error: #FFFFFF;
+  --color-light-error-container: #FFDAD6;
+  --color-light-on-error-container: #93000A;
+  --color-light-background: #FFF8F4;
+  --color-light-on-background: #201B16;
+  --color-light-surface: #FFF8F4;
+  --color-light-surface-dim: #E3D8D0;
+  --color-light-surface-bright: #FFF8F4;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #FDF2E9;
+  --color-light-surface-container: #F7ECE3;
+  --color-light-surface-container-high: #F1E6DE;
+  --color-light-surface-container-highest: #ECE1D8;
+  --color-light-on-surface: #201B16;
+  --color-light-surface-variant: #FCDBD8;
+  --color-light-on-surface-variant: #58413F;
+  --color-light-outline: #8B716F;
+  --color-light-outline-variant: #DFBFBC;
+  --color-light-inverse-surface: #352F2A;
+  --color-light-inverse-on-surface: #FAEFE6;
+  --color-light-inverse-primary: #FFB3AE;
+
+  --font-display: "Newsreader", Georgia, serif;
+  --font-headline: "Newsreader", Georgia, serif;
+  --font-title: "Lato", system-ui, sans-serif;
+  --font-body: "Lato", system-ui, sans-serif;
+  --font-label: "Lato", system-ui, sans-serif;
+  --font-mono: "Red Hat Mono", monospace;
+
+  --radius-sm: 4px;
+  --radius-DEFAULT: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-full: 9999px;
+}
+
+/* Editorial Markdown Preview Typography */
+.markdown-prose h1 {
+  font-family: "Newsreader", Georgia, serif;
+  font-size: 32px;
+  line-height: 38px;
+  font-weight: 600;
+  letter-spacing: -0.4px;
+  color: #201B16;
+  margin-top: 0;
+  margin-bottom: 16px;
+}
+
+.markdown-prose h2 {
+  font-family: "Newsreader", Georgia, serif;
+  font-size: 24px;
+  line-height: 30px;
+  font-weight: 600;
+  letter-spacing: -0.2px;
+  color: #201B16;
+  margin-top: 28px;
+  margin-bottom: 12px;
+}
+
+.markdown-prose h3 {
+  font-family: "Lato", system-ui, sans-serif;
+  font-size: 18px;
+  line-height: 24px;
+  font-weight: 700;
+  color: #201B16;
+  margin-top: 22px;
+  margin-bottom: 8px;
+}
+
+.markdown-prose p {
+  font-family: "Lato", system-ui, sans-serif;
+  font-size: 16px;
+  line-height: 26px;
+  color: #201B16;
+  margin-bottom: 16px;
+}
+
+.markdown-prose ul,
+.markdown-prose ol {
+  font-family: "Lato", system-ui, sans-serif;
+  font-size: 16px;
+  line-height: 26px;
+  color: #201B16;
+  padding-left: 24px;
+  margin-bottom: 16px;
+}
+
+.markdown-prose ul {
+  list-style-type: disc;
+}
+
+.markdown-prose ol {
+  list-style-type: decimal;
+}
+
+.markdown-prose li {
+  margin-bottom: 6px;
+}
+
+.markdown-prose blockquote {
+  border-left: 3px solid #7D1017;
+  background-color: #FDF2E9;
+  padding: 12px 16px;
+  margin: 20px 0;
+  border-radius: 0 8px 8px 0;
+  font-family: "Newsreader", Georgia, serif;
+  font-style: italic;
+  font-size: 17px;
+  line-height: 26px;
+  color: #58413F;
+}
+
+.markdown-prose blockquote p:last-child {
+  margin-bottom: 0;
+}
+
+.markdown-prose code {
+  font-family: "Red Hat Mono", monospace;
+  font-size: 13px;
+  background-color: #F7ECE3;
+  color: #7D1017;
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+
+.markdown-prose pre {
+  font-family: "Red Hat Mono", monospace;
+  font-size: 13px;
+  line-height: 22px;
+  background-color: #F7ECE3;
+  color: #201B16;
+  padding: 16px;
+  border-radius: 8px;
+  overflow-x: auto;
+  margin: 18px 0;
+}
+
+.markdown-prose pre code {
+  background-color: transparent;
+  color: inherit;
+  padding: 0;
+}
+
+.markdown-prose a {
+  color: #436086;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.markdown-prose hr {
+  border: 0;
+  height: 1px;
+  background-color: #DFBFBC;
+  margin: 28px 0;
+}
+
+.markdown-prose strong {
+  font-weight: 700;
+  color: #201B16;
+}
+
+.markdown-prose em {
+  font-style: italic;
+}
+
+.markdown-prose-empty {
+  color: #58413F;
+  font-style: italic;
+}
